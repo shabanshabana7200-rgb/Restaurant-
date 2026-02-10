@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spice Delight Restaurant</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #8b0000;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section, article {
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        h2 {
+            color: #8b0000;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .radio-group {
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #8b0000;
+            color: white;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Spice Delight Restaurant</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#booking">Book Table</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Section 1: About Restaurant -->
+    <section id="about">
+        <h2>About Our Restaurant</h2>
+        <p>
+            Spice Delight Restaurant offers delicious South Indian and North Indian
+            dishes with fresh ingredients and authentic taste.
+        </p>
+    </section>
+
+    <!-- Section 2: Food Menu -->
+    <section id="menu">
+        <h2>Food Menu</h2>
+        <ul>
+            <li>Idli & Sambar</li>
+            <li>Dosa</li>
+            <li>Veg Biryani</li>
+            <li>Chicken Curry</li>
+            <li>Paneer Butter Masala</li>
+        </ul>
+    </section>
+
+    <!-- Article: Chef's Special -->
+    <article>
+        <h2>Chef's Special</h2>
+        <p>
+            Our chef recommends the special **Hyderabadi Dum Biryani**
+            prepared with rich spices and aromatic basmati rice.
+        </p>
+    </article>
+
+    <!-- Part 2: Table Booking Form -->
+    <section id="booking">
+        <h2>Table Booking Form</h2>
+
+        <form onsubmit="return bookTable()">
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Number of Guests:</label>
+            <input type="number" min="1" required>
+
+            <label>Food Preference:</label>
+            <div class="radio-group">
+                <input type="radio" name="food" required> Veg
+                <input type="radio" name="food"> Non-Veg
+            </div>
+
+            <label>Meal Type:</label>
+            <select required>
+                <option value="">Select</option>
+                <option>Breakfast</option>
+                <option>Lunch</option>
+                <option>Dinner</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>📍 12, Main Road, Chennai</p>
+    <p>📞 Contact: 9876543210</p>
+</footer>
+
+<script>
+    function bookTable() {
+        alert("Table booked successfully!");
+        return false;
+    }
+</script>
+
+</body>
+</html>
